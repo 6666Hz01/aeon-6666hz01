@@ -20,13 +20,14 @@
     "last_error": "grok: grok needs auth: run 'grok login' or set XAI_API_KEY"
   },
   "heartbeat": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-07T00:26:13Z",
     "total_runs": 2,
     "total_successes": 0,
     "total_failures": 2,
     "consecutive_failures": 2,
     "success_rate": 0,
-    "last_error": "grok: grok needs auth: run 'grok login' or set XAI_API_KEY"
+    "last_error": "grok: grok needs auth: run 'grok login' or set XAI_API_KEY",
+    "last_dispatch": "2026-12-07T02:27:58Z"
   }
 }
