@@ -21,13 +21,13 @@
   },
   "heartbeat": {
     "last_status": "failed",
-    "last_failed": "2026-12-07T02:28:27Z",
-    "total_runs": 3,
+    "last_failed": "2026-12-07T10:46:00Z",
+    "total_runs": 4,
     "total_successes": 0,
-    "total_failures": 3,
-    "consecutive_failures": 3,
+    "total_failures": 4,
+    "consecutive_failures": 4,
     "success_rate": 0,
-    "last_error": "grok: grok needs auth: run 'grok login' or set XAI_API_KEY",
+    "last_error": "kimi: kimi exited 1: error: failed to run prompt: provider.rate_limit: 429 Your account org-987fcfc76f3e46ec958bb8648cc51481 <ak-fedasfky659111dd3",
     "last_dispatch": "2026-12-07T02:27:58Z"
   }
 }
