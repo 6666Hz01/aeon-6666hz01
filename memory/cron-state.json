@@ -8,5 +8,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "grok: grok needs auth: run 'grok login' or set XAI_API_KEY"
+  },
+  "auto-workflow": {
+    "last_status": "failed",
+    "last_failed": "2026-12-07T00:20:13Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "grok: grok needs auth: run 'grok login' or set XAI_API_KEY"
   }
 }
